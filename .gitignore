@@ -1,0 +1,8 @@
+airflow/venv/
+airflow/.venv/
+airflow/airflow_venv/
+airflow/dags/__pycache__/
+airflow/*.pyc/
+airflow/.DS_Store/
+airflow/logs/
+airflow/airflow.cfg
